@@ -855,6 +855,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1075-project-employees-i](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1075-project-employees-i) |
 | [1084-sales-analysis-iii](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1084-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1148-article-views-i) |
+| [1179-reformat-department-table](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1179-reformat-department-table) |
 | [1407-top-travellers](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1407-top-travellers) |
 | [1484-group-sold-products-by-the-date](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/NILESHSETH/Leetcodeeeee/tree/master/1527-patients-with-a-condition) |
